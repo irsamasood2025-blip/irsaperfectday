@@ -1,0 +1,385 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Your Own Perfect Day</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">✦ 24<span>HOURS</span></div>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#create">Create</a>
+        <a href="#story">My Day</a>
+    </div>
+</nav>
+
+
+<!-- INTRODUCTION -->
+
+<section class="intro">
+
+    <div class="intro-badge">
+        WELCOME TO 24 HOURS
+    </div>
+
+    <h1>
+        Don't just imagine a perfect day.
+        <br>
+        <span>CREATE ONE.</span>
+    </h1>
+
+    <p class="intro-text">
+        Instead of writing a paragraph about what a perfect day
+        should look like, this website lets <strong>YOU create your own.</strong>
+        <br><br>
+        Choose your moments, your atmosphere, the people around you,
+        and the little things that make your day special.
+        <br><br>
+        <strong>Because everyone's perfect day is different.</strong>
+    </p>
+
+    <a href="#home" class="start-button">
+        LET'S CREATE ✦
+    </a>
+
+</section>
+
+
+<!-- COVER -->
+
+<section class="hero" id="home">
+
+    <div class="hero-text">
+
+        <div class="small">
+            ONE DAY • INFINITE POSSIBILITIES
+        </div>
+
+        <h2>
+            CREATE YOUR OWN
+            <br>
+            <span>PERFECT DAY.</span>
+        </h2>
+
+        <p>
+            You have 24 hours.
+            <br>
+            What will you do with them?
+            <br><br>
+            Choose → Create → Experience → Remember.
+        </p>
+
+        <a href="#create">
+            <button class="main-button">
+                CREATE MY DAY →
+            </button>
+        </a>
+
+        <button class="main-button" onclick="surprise()">
+            🎲 SURPRISE ME
+        </button>
+
+    </div>
+
+    <div class="orb"></div>
+
+</section>
+
+
+<!-- CREATE YOUR DAY -->
+
+<section id="create">
+
+    <div class="heading">
+
+        <div class="small">
+            01 / DESIGN YOUR DAY
+        </div>
+
+        <h2>
+            Make it <span>yours.</span>
+        </h2>
+
+        <p>
+            There are no wrong choices.
+            Pick the things that would make your day feel perfect to you.
+        </p>
+
+    </div>
+
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>🌅 How does your day begin?</h3>
+
+            <p>Choose your first chapter.</p>
+
+            <button class="option"
+                onclick="choose(this,'morning','A sunrise adventure')">
+                🌞 Sunrise adventure
+            </button>
+
+            <button class="option"
+                onclick="choose(this,'morning','A peaceful morning')">
+                ☕ Peaceful morning
+            </button>
+
+            <button class="option"
+                onclick="choose(this,'morning','A rainy cozy morning')">
+                🌧️ Rainy morning
+            </button>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>🎧 What is your atmosphere?</h3>
+
+            <p>Give your day a feeling.</p>
+
+            <button class="option"
+                onclick="choose(this,'vibe','Music everywhere')">
+                🎵 Music
+            </button>
+
+            <button class="option"
+                onclick="choose(this,'vibe','Nature and fresh air')">
+                🌿 Nature
+            </button>
+
+            <button class="option"
+                onclick="choose(this,'vibe','Cozy little corners')">
+                ☁️ Cozy
+            </button>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>✨ Your unforgettable moment</h3>
+
+            <p>What would you want to remember?</p>
+
+            <button class="option"
+                onclick="choose(this,'moment','Create something')">
+                🎨 Create
+            </button>
+
+            <button class="option"
+                onclick="choose(this,'moment','Explore somewhere new')">
+                🧭 Explore
+            </button>
+
+            <button class="option"
+                onclick="choose(this,'moment','Laugh until midnight')">
+                😂 Laugh
+            </button>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>💫 Who makes it better?</h3>
+
+            <p>Choose your companions.</p>
+
+            <button class="option"
+                onclick="choose(this,'people','Family')">
+                👨‍👩‍👧 Family
+            </button>
+
+            <button class="option"
+                onclick="choose(this,'people','Friends')">
+                👯 Friends
+            </button>
+
+            <button class="option"
+                onclick="choose(this,'people','Pets')">
+                🐾 Pets
+            </button>
+
+        </div>
+
+
+        <div class="card wide">
+
+            <h3>💭 Add something only YOU would choose.</h3>
+
+            <p>
+                This is the part nobody else can decide for you.
+            </p>
+
+            <textarea
+                id="custom"
+                placeholder="One thing that would make my perfect day unforgettable is..."
+            ></textarea>
+
+        </div>
+
+    </div>
+
+
+    <div class="center">
+
+        <button class="main-button" onclick="createDay()">
+            ✦ REVEAL MY PERFECT DAY
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- YOUR STORY -->
+
+<section id="story">
+
+    <div class="heading">
+
+        <div class="small">
+            02 / YOUR STORY
+        </div>
+
+        <h2>
+            The day <span>you created.</span>
+        </h2>
+
+        <p>
+            Your choices are now becoming your own unique perfect day.
+        </p>
+
+    </div>
+
+
+    <div class="result" id="result">
+
+        <h3>✦ MY PERFECT DAY</h3>
+
+        <p>
+            Choose your options above and reveal your day.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- PERSONALITY -->
+
+<section>
+
+    <div class="heading">
+
+        <div class="small">
+            03 / DISCOVER YOUR VIBE
+        </div>
+
+        <h2>
+            What kind of <span>day-maker</span> are you?
+        </h2>
+
+        <p>
+            Your choices reveal a little something about your style of living.
+        </p>
+
+    </div>
+
+
+    <div class="personality" id="personality">
+
+        <div class="personality-icon">
+            ✨
+        </div>
+
+        <h2>
+            Your result is waiting...
+        </h2>
+
+        <p>
+            Create your perfect day first.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- TIME CAPSULE -->
+
+<section>
+
+    <div class="heading">
+
+        <div class="small">
+            04 / TIME CAPSULE
+        </div>
+
+        <h2>
+            Leave something <span>behind.</span>
+        </h2>
+
+        <p>
+            Write one sentence for your future self.
+        </p>
+
+    </div>
+
+
+    <div class="memory">
+
+        <div class="personality-icon">
+            💌
+        </div>
+
+        <h2>
+            A message to future me
+        </h2>
+
+        <input
+            id="memory"
+            placeholder="Today was perfect because..."
+        >
+
+        <br><br>
+
+        <button class="main-button" onclick="saveMemory()">
+            SEAL MY MEMORY ✦
+        </button>
+
+        <div id="message"></div>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <strong>24 HOURS ✦</strong>
+
+    <p>
+        One day. Infinite possibilities. Your story.
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
+```
